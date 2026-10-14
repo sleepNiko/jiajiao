@@ -1,0 +1,43 @@
+# ---- 通用 ----
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+
+# ---- 敏感文件（切勿提交）----
+.env
+*.p12
+*.p7b
+*.cer
+*.csr
+*.keystore
+*.jks
+
+# ---- HarmonyOS / DevEco Studio ----
+MyFirstPro/oh_modules/
+MyFirstPro/node_modules/
+MyFirstPro/.hvigor/
+MyFirstPro/.idea/
+MyFirstPro/.cxx/
+MyFirstPro/.clangd/
+MyFirstPro/.clang-tidy/
+MyFirstPro/**/build/
+MyFirstPro/**/.preview/
+MyFirstPro/**/.test/
+MyFirstPro/local.properties
+MyFirstPro/oh-package-lock.json5
+MyFirstPro/key/
+# 编译产物（源码是 .ets，.js 由构建生成）
+MyFirstPro/entry/src/main/ets/**/*.js
+MyFirstPro/entry/src/main/ets/**/*.js.map
+
+# ---- Python / Django ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+MyServer/db.sqlite3
+MyServer/media/
+MyServer/staticfiles/

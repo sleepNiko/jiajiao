@@ -1,0 +1,13 @@
+{
+  "src": [
+    "pages/login",
+    "pages/theMainPage",
+    "pages/register",
+    "pages/RechargePage",
+    "pages/UserProfile",
+    "pages/RealNameAuth",
+    "pages/ChatPage",
+    "pages/FeedbackPage",
+    "pages/AnalysisPage"
+  ]
+}
